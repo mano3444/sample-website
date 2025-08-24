@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Rajesh Kumar's Boutique - Luxury Fashion & Beauty</title>
+    <meta name="description" content="Premium women's tailoring, bridal wear, designer dresses, and professional makeup services by Designer Rajesh Kumar. Book your appointment today.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sample.css">
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Gradients and Colors */
+.gradient-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #FFD700 50%, #B8860B 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #D4AF37, #FFD700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #D4AF37, #FFD700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: linear-gradient(135deg, #D4AF37, #FFD700);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #D4AF37;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #D4AF37 0%, #FFD700 50%, #B8860B 100%);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 2px solid #FFD700;
+  color: #FFD700;
+  background: transparent;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  background: #FFD700;
+  color: #000;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background-image: url('luxury-cosmetics.webp');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Sections */
+.section {
+  padding: 5rem 0;
+}
+
+.section-gray {
+  background-color: #f8f9fa;
+}
+
+.section-dark {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.25rem;
+  text-align: center;
+  color: #666;
+  margin-bottom: 4rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid Layouts */
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.2);
+}
+
+.card-icon {
+  width: 4rem;
+  height: 4rem;
+  background: linear-gradient(135deg, #D4AF37 0%, #FFD700 50%, #B8860B 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.card ul {
+  list-style: none;
+  color: #666;
+}
+
+.card li {
+  margin-bottom: 0.5rem;
+}
+
+/* About Section */
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  font-size: 1.125rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.badge {
+  background: white;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  color: #D4AF37;
+  font-weight: 600;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-card {
+  /* background: linear-gradient(135deg, #FFD700, #D4AF37); */
+  border-radius: 1rem;
+  padding: 2rem;
+  /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); */
+}
+
+.about-inner {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.avatar {
+  width: 8rem;
+  height: 8rem;
+  /* background: linear-gradient(135deg, #e5e5e5, #d1d1d1); */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 1rem;
+}
+
+.about-inner h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  transform: translateY(29vh);
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.about-inner p {
+  color: #D4AF37;
+  transform: translateY(28vh);
+  font-weight: 600;
+}
+
+/* Portfolio */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.portfolio-item {
+  height: 30rem;
+  /* border-radius: 1rem; */
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background: no-repeat center/cover;
+  background-image: url('bridal-collection.jpg');
+}
+
+.portfolio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(212, 175, 55, 0.3)); */
+  
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+  opacity: 1;
+  color: yellow;
+}
+
+.portfolio-overlay h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* Testimonials */
+.testimonial {
+  /* background: #f8f9fa; */
+  border-radius: 1rem;
+  padding: 2rem;
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); */
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.testimonial-avatar {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.testimonial-info h4 {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.stars {
+  color: #FFD700;
+}
+
+.testimonial p {
+  color: #555;
+  font-style: italic;
+}
+
+/* Contact Section */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.contact-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.contact-icon {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(135deg, #D4AF37 0%, #FFD700 50%, #B8860B 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+.contact-details p:first-child {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.contact-details p:last-child {
+  color: #ccc;
+}
+
+/* Forms */
+.form-container {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  color: #333;
+}
+
+.form-container h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.demo-notice {
+  background: #fef3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #856404;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #FFD700;
+  box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.2);
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: white;
+  padding: 3rem 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.footer-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.footer-section h4 {
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.footer-section p {
+  color: #999;
+  margin-bottom: 1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+  color: #999;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: #FFD700;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #D4AF37;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.social-link:hover {
+  background: #FFD700;
+}
+
+.newsletter-form {
+  display: flex;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0.5rem;
+  background: #333;
+  border: 1px solid #555;
+  border-radius: 0.5rem 0 0 0.5rem;
+  color: white;
+}
+
+.newsletter-input:focus {
+  outline: none;
+  border-color: #FFD700;
+}
+
+.newsletter-btn {
+  background: linear-gradient(135deg, #D4AF37 0%, #FFD700 50%, #B8860B 100%);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 2rem;
+  text-align: center;
+  color: #999;
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Navigation */
+.mobile-menu {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">Designer Rajesh Kumar</div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-menu">☰</button>
+                <a href="#contact" class="btn-primary">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero animate-fade-in">
+        <div class="container">
+            <h1 class="font-playfair">
+                Luxury Fashion &
+                <span class="text-gradient">Beauty Artistry</span>
+            </h1>
+            <p>Exquisite women's tailoring, stunning bridal wear, and professional makeup services crafted with passion and precision</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">Explore Collections</a>
+                <a href="#contact" class="btn-secondary">Book Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-gray">
+        <div class="container">
+            <div class="about-content animate-slide-up">
+                <div class="about-text">
+                    <h2 class="font-playfair">
+                        Meet Designer
+                        <span class="text-gradient">Rajesh Kumar</span>
+                    </h2>
+                    <p>With over 15 years of experience in haute couture and beauty artistry, Designer Rajesh Kumar has established himself as a premier name in luxury fashion. His expertise spans from intricate bridal wear to contemporary designer pieces, each crafted with meticulous attention to detail.</p>
+                    <p>Combining traditional craftsmanship with modern aesthetics, Rajesh creates timeless pieces that celebrate the beauty and elegance of every woman. His makeup artistry complements his fashion designs, offering complete transformation experiences.</p>
+                    <div class="badges">
+                        <div class="badge">15+ Years Experience</div>
+                        <div class="badge">500+ Happy Clients</div>
+                        <div class="badge">Award Winning Designer</div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="about-inner">
+                            <div class="avatar">
+                                <img src="rajesh_ji-removebg-preview.png">
+                            </div>
+                            <h3 class="font-playfair">Rajesh Kumar</h3>
+                            <p>Master Designer & Makeup Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title font-playfair">
+                Our Premium <span class="text-gradient">Services</span>
+            </h2>
+            <p class="section-subtitle">From custom tailoring to complete bridal makeovers, we offer comprehensive fashion and beauty solutions</p>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">✂️</div>
+                    <h3 class="font-playfair">Custom Women's Tailoring</h3>
+                    <p>Perfectly fitted garments crafted to your measurements and style preferences. From casual wear to formal attire, each piece is a masterpiece.</p>
+                    <ul>
+                        <li>• Precision measurements & fitting</li>
+                        <li>• Premium fabric selection</li>
+                        <li>• Custom design consultation</li>
+                        <li>• Multiple fitting sessions</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">👰</div>
+                    <h3 class="font-playfair">Bridal & Party Wear</h3>
+                    <p>Stunning bridal ensembles and party wear that make your special moments unforgettable. Each design tells your unique story.</p>
+                    <ul>
+                        <li>• Bridal lehengas & sarees</li>
+                        <li>• Reception gowns</li>
+                        <li>• Party wear collections</li>
+                        <li>• Matching accessories</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">💄</div>
+                    <h3 class="font-playfair">Makeup & Beauty Services</h3>
+                    <p>Professional makeup artistry for all occasions. From natural looks to glamorous transformations, we enhance your natural beauty.</p>
+                    <ul>
+                        <li>• Bridal makeup packages</li>
+                        <li>• Party & event makeup</li>
+                        <li>• Hair styling services</li>
+                        <li>• Makeup trials available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title font-playfair">
+                Our <span class="text-gradient">Portfolio</span>
+            </h2>
+            <p class="section-subtitle">Discover our latest creations and transformations</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" style="background: linear-gradient(135deg,); ">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Bridal Collection</h4>
+                            <p>Elegant wedding ensembles</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" style="background: linear-gradient(135deg);background-image: url('desine dress.jpg');">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Designer Dresses</h4>
+                            <p>Contemporary fashion pieces</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" style="background: linear-gradient(135deg);background-image: url('makeup-artitsy.jpg'); ">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Makeup Artistry</h4>
+                            <p>Professional transformations</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" style="background: linear-gradient(135deg);background-image: url('party-wear.jpg'); ">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Party Wear</h4>
+                            <p>Glamorous evening attire</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" style="background: linear-gradient(135deg,); background-image: url('coustom-tailoring.jpg');">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Custom Tailoring</h4>
+                            <p>Perfectly fitted garments</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" style="background: linear-gradient(135deg,); background-image: url('bridal-mekeup.jpg');">
+                    <div class="portfolio-overlay">
+                        <div>
+                            <h4 class="font-playfair">Bridal Makeup</h4>
+                            <p>Wedding day perfection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title font-playfair">
+                Client <span class="text-gradient">Testimonials</span>
+            </h2>
+            <p class="section-subtitle">What our satisfied clients say about their experience</p>
+            
+            <div class="grid grid-3">
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #ec4899, #be185d);">P</div>
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p>"Rajesh created the most beautiful bridal lehenga for my wedding. The attention to detail and craftsmanship was exceptional. I felt like a princess!"</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">A</div>
+                        <div class="testimonial-info">
+                            <h4>Anita Gupta</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p>"The makeup and styling for my daughter's engagement was flawless. Rajesh's team made her look absolutely stunning. Highly recommended!"</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8);">S</div>
+                        <div class="testimonial-info">
+                            <h4>Sunita Patel</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p>"Professional service and beautiful designs. My custom sarees fit perfectly and the quality is outstanding. Worth every penny!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title font-playfair">
+                Book Your <span class="text-gradient">Appointment</span>
+            </h2>
+            <p class="section-subtitle" style="color: #ccc;">Ready to create something beautiful? Get in touch with us today</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="font-playfair">Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <p>Address</p>
+                            <p>PadmPur, Sri Ganaganagar, Rajasthan,India<p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <p>Phone</p>
+                            <p>+91 9664365858</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <p>Email</p>
+                            <p>rk5542231@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <p>Hours</p>
+                            <p>Mon-Sat: 10AM-8PM, Sun: 12PM-6PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <h3 class="font-playfair">Book Appointment</h3>
+                    
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="First Name" class="form-control" required>
+                            <input type="text" placeholder="Last Name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="">Select Service</option>
+                                <option value="tailoring">Custom Tailoring</option>
+                                <option value="bridal">Bridal Wear</option>
+                                <option value="makeup">Makeup Services</option>
+                                <option value="consultation">Consultation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Special Requirements or Message" rows="4" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%; padding: 1rem;">Book Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="font-playfair text-gradient">Designer Rajesh Kumar</h3>
+                    <p>Creating timeless fashion and beauty experiences with passion and precision.</p>
+                    <div class="social-links">
+                        <div class="social-link">📘</div>
+                        <div class="social-link">📷</div>
+                        <div class="social-link">🐦</div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Custom Tailoring</a></li>
+                        <li><a href="#services">Bridal Wear</a></li>
+                        <li><a href="#services">Makeup Services</a></li>
+                        <li><a href="#contact">Consultations</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with our latest collections and offers.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Designer Rajesh Kumar's Boutique. All rights reserved. | Crafted with ❤️ for fashion lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = this.querySelector('input[placeholder="First Name"]').value;
+            const service = this.querySelector('select').value;
+            
+            if (name && service) {
+                const button = this.querySelector('button[type="submit"]');
+                const originalText = button.textContent;
+                button.textContent = 'Appointment Requested! ✓';
+                button.style.background = 'linear-gradient(135deg, #10B981, #059669)';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '';
+                    this.reset();
+                }, 3000);
+            } else {
+                alert('Please fill in your name and select a service.');
+            }
+        });
+
+        // Newsletter subscription
+        document.querySelector('.newsletter-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            const email = this.previousElementSibling.value;
+            
+            if (email && email.includes('@')) {
+                const originalText = this.textContent;
+                this.textContent = 'Subscribed! ✓';
+                this.style.background = 'linear-gradient(135deg, #10B981, #059669)';
+                
+                setTimeout(() => {
+                    this.textContent = originalText;
+                    this.style.background = '';
+                    this.previousElementSibling.value = '';
+                }, 3000);
+            } else {
+                alert('Please enter a valid email address.');
+            }
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card, .portfolio-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Mobile menu toggle (basic implementation)
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '100%';
+                navLinks.style.left = '0';
+                navLinks.style.right = '0';
+                navLinks.style.background = 'white';
+                navLinks.style.padding = '1rem';
+                navLinks.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'973725d3a0530522',t:'MTc1NTkxNTgwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
